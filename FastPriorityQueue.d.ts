@@ -1,6 +1,8 @@
 declare class FastPriorityQueue<T> {
   /** The provided comparator function should take a, b and return *true* when a < b. */
   constructor(comparator?: (a: T, b: T) => boolean);
+  /** internal array */
+  array: T[];
   /** Add an element into the queue. Runs in O(log n) time. */
   add: (value: T) => void;
   /** Copy the priority queue into another, and return it. Queue items are shallow-copied. Runs in `O(n)` time. */
